@@ -1,5 +1,4 @@
-#summary LMT SCHEMA 1.1
-{{{
+```
 create table FILESYSTEM_INFO (
     FILESYSTEM_ID   integer         not null auto_increment,
     FILESYSTEM_NAME varchar(128)    not null,
@@ -684,4 +683,4 @@ insert into MDS_VARIABLE_INFO (VARIABLE_NAME,VARIABLE_LABEL,THRESH_TYPE, THRESH_
 insert into ROUTER_VARIABLE_INFO (VARIABLE_NAME,VARIABLE_LABEL,THRESH_TYPE) values ('BYTES','Bytes', 0);
 insert into ROUTER_VARIABLE_INFO (VARIABLE_NAME,VARIABLE_LABEL,THRESH_TYPE) values ('RATE', 'Rate', 0);
 insert into ROUTER_VARIABLE_INFO (VARIABLE_NAME,VARIABLE_LABEL,THRESH_TYPE, THRESH_VAL1, THRESH_VAL2) values ('PCT_CPU', '%CPU', 3, 90., 101.);
-}}}
+```

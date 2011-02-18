@@ -1,5 +1,3 @@
-#summary LMT Architecture
-
 The Lustre Monitoring Tool is divided into three parts.
 
 The _lmt-server-agent_ package contains Cerebro metric plugins that run on
@@ -14,7 +12,7 @@ The _lmt-gui_ package contains the GUI (*lwatch*) and text (*lstat*) cilents.
 These programs speak only MySQL API and can display data from multiple
 _lmt-server_ instances.
 
-http://lmt.googlecode.com/svn/wiki/arch.png
+[[arch.png]]
 
 Generally people configure one MySQL database per "Lustre cluster", where
 each Lustre cluster has one or more file systems participating in the same
