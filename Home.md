@@ -2,11 +2,11 @@ The Lustre Monitoring Tool (LMT) monitors Lustre File System servers (MDT, OST, 
 
 LMT3 has been tested with Lustre 1.8.3 and has following new features:
 
-    * New ltop that works directly with Cerebro and has an expanded display.
-    * Auto-configuration of MySQL database (lustre config is determied on the fly)
-    * Improved error handling and logging (configurable)
-    * New config file
-    * Code improvements for maintainability 
+* New ltop that works directly with Cerebro and has an expanded display.
+* Auto-configuration of MySQL database (lustre config is determied on the fly)
+* Improved error handling and logging (configurable)
+* New config file
+* Code improvements for maintainability 
 
 To get started, see the [[Installation]] wiki page.
 
