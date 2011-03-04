@@ -8,6 +8,6 @@ LMT3 has been tested with Lustre 1.8.3 and has following new features:
 * New config file
 * Code improvements for maintainability 
 
-To get started, see the [[Installation]] wiki page.
+To get started, see the [[Installation]] wiki page.  Information for signing up for the [lmt-discuss mailing list](Mailing Lists) is also available.
 
 [[arch.png]]
