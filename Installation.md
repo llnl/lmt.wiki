@@ -96,7 +96,7 @@ that you can see live data with _ltop_:
 If you don't, you may need to debug your Cerebro configuration.
 A few things to check are
 
-* Does _cerebro-stat -l_ show _lmt`__ prefixed metrics?
+* Does _cerebro-stat -l_ show \_lmt\_ prefixed metrics?
 * Does _cerebro-stat -m metricname_ show live data?
 * Are you speaking/listening on the correct interfaces?
 * Can the network you are using pass multicast traffic?
