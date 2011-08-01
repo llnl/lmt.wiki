@@ -25,7 +25,7 @@ three stages.
 * **lmt-gui** and **java-1.5.0-ibm** (or other JRE package) on desktop or management node.
 * Set up _~/.lmtrc_ on desktop or management node and run _lwatch_.
 
-NOTE: The **lmt-gui** package source is a separate repo, <http://github.com/chaos/lmt-gui>.
+NOTE: The **lmt-gui** package is available in a separate repository, <http://github.com/chaos/lmt-gui>.
 
 # Detailed Installation Instructions
 
