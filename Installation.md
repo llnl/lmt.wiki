@@ -25,7 +25,7 @@ three stages.
 * **lmt-gui** and **java-1.5.0-ibm** (or other JRE package) on desktop or management node.
 * Set up _~/.lmtrc_ on desktop or management node and run _lwatch_.
 
----
+NOTE: The **lmt-gui** package source is a separate repo, <http://github.com/chaos/lmt-gui>.
 
 # Detailed Installation Instructions
 
@@ -221,6 +221,8 @@ The row count should be increasing:
         test> 
 
 ## Get lwatch (GUI) Working
+
+NOTE: The _lwatch_ program is part of the **lmt-gui** package, the source of which is found in the repository <http://github.com/chaos/lmt-gui>.
 
 _lwatch_ require an optimization in the database to make queries over
 long time periods complete quickly.  Data that is gathered at 5s intervals
