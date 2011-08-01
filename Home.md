@@ -1,3 +1,11 @@
+# Shortcuts
+
+* [[Installation instructions|Installation]]
+* [[Mailing list|Mailing-List]]
+* [[Architecture description|Architecture]]
+
+# Overview
+
 The Lustre Monitoring Tool (LMT) monitors Lustre File System servers (MDT, OST, and LNET routers). It collects data using the Cerebro monitoring system and stores it in a MySQL database. Graphical and text clients are provided which display historical and real time data pulled from the database. 
 
 LMT3 has been tested with Lustre 1.8.3 and has following new features:
@@ -8,6 +16,5 @@ LMT3 has been tested with Lustre 1.8.3 and has following new features:
 * New config file
 * Code improvements for maintainability 
 
-To get started, see the [[Installation]] wiki page.  Information about the [[lmt-discuss mailing list|Mailing-List]] is also available.
 
 [[arch.png]]
