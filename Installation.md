@@ -1,5 +1,4 @@
-Installation has been simplified in LMT version 3.  It can be done in
-three stages.
+Installation has been simplified in LMT version 3.
 
 # Quick Install Instructions
 
@@ -17,15 +16,6 @@ three stages.
 * Set up _/etc/lmt/lmt.conf_ 
 * Create databases for each file system to be monitored with _lmtinit -a fsname_.
 * Restart _cerebrod_.
-
-## To get _lwatch_ (GUI) working
-
-* Add cron job for aggregation scripts on management node.
-* Install additional packages:
-* **lmt-gui** and **java-1.5.0-ibm** (or other JRE package) on desktop or management node.
-* Set up _~/.lmtrc_ on desktop or management node and run _lwatch_.
-
-NOTE: The **lmt-gui** package is available in a separate repository, <http://github.com/chaos/lmt-gui>.
 
 # Detailed Installation Instructions
 
@@ -219,52 +209,3 @@ The row count should be increasing:
                                 TIMESTAMP_INFO   470209
                                        VERSION   0
         test> 
-
-## Get lwatch (GUI) Working
-
-NOTE: The _lwatch_ program is part of the **lmt-gui** package, the source of which is found in the repository <http://github.com/chaos/lmt-gui>.
-
-_lwatch_ require an optimization in the database to make queries over
-long time periods complete quickly.  Data that is gathered at 5s intervals
-is aggregated and inserted into coarse grained versions of the same tables.
-
-Set up the following cron job to run as root on your LMT server machine:
-
-        20 * * * *      /usr/share/lmt/cron/lmt_agg.cron
-
-After it has run, you can use lmtsh as above to verify that the tables
-with names containing _`_AGGREGATE`__ are getting populated.
-
-The **lmt-gui** package contains the _lwatch_ java client that can be used to
-view live data similar to _ltop_, only viewed through the database,
-or to graph historical LMT data from the database.
-It also contains the _lstat_ text client which can be used for testing.
-You may wish to install this package on your desktop machine and
-configure the MySQL server to allow the read-only LMT user to access the
-database remotely.  It can also be installed on the LMT server.
-Install the package and its prerequisites (a java runtime - it seems to
-work best with IBM's).
-
-_lwatch_ and _lstat_ read a _.lmtrc_ file in your home directory.
-This file should contain a stanza for each file system you wish to monitor.
-Each stanza includes the read-only database account information and
-the name of the file system, e.g.:
-
-        filesys.1.name=test
-        filesys.1.mountname=/p/test
-        filesys.1.dbhost=127.0.0.1
-        filesys.1.dbport=3306
-        filesys.1.dbuser=lwatchclient
-        filesys.1.dbauth=
-        filesys.1.dbname=filesystem_test
-        
-        filesys.2.name=foo
-        filesys.2.mountname=/p/foo
-        filesys.2.dbhost=127.0.0.1
-        filesys.2.dbport=3306
-        filesys.2.dbuser=lwatchclient
-        filesys.2.dbauth=
-        filesys.2.dbname=filesystem_foo
-
-You should now be able to start _lwatch_ and explore its GUI.
-Double-click on a value to open the dialog for graphing its historical values.
