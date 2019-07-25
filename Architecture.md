@@ -8,11 +8,11 @@ The _lmt-server_ package contains a Cerebro monitor plugin that pulls data
 from the Crebro monitoring network, and pushes it into the MySQL database.
 It also contains the *ltop* client and other utilities for administering LMT.
 
-The _lmt-gui_ package contains the GUI (*lwatch*) and text (*lstat*) cilents.
-These programs speak only MySQL API and can display data from multiple
-_lmt-server_ instances.
+The lmt-gui project is obsolete and is no longer maintained.
 
 [[arch.png]]
+
+The MySQL database is optional - required only for storing historical data.
 
 Generally people configure one MySQL database per "Lustre cluster", where
 each Lustre cluster has one or more file systems participating in the same
