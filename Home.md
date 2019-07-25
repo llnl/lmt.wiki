@@ -6,9 +6,9 @@
 
 # Overview
 
-The Lustre Monitoring Tool (LMT) monitors Lustre File System servers (MDT, OST, and LNET routers). It collects data using the Cerebro monitoring system and stores it in a MySQL database. Graphical and text clients are provided which display historical and real time data pulled from the database. 
+The Lustre Monitoring Tool (LMT) monitors Lustre File System servers (MDT, OST, and LNET routers). It collects data using the Cerebro monitoring system and optionally stores it in a MySQL database. A text client is provided which displays real time data from Cerebro, and historical data saved to a file.
 
-LMT 3.1.6 supports (mostly) Lustre 2.4.X.  There is currently no support for multiple MDTs in the same filesystem (DNE1).
+LMT 3.2.6 supports Lustre 2.5.X through 2.12.X.  It provides support for multiple MDTs in the same filesystem (DNE1 and DNE2).
 
 LMT3 added the following features versus LMT2:
 
