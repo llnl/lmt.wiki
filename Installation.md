@@ -93,9 +93,9 @@ A few things to check are
 
 Visit the Cerebro sourceforge project site for further cerebro info.
 
-## Get MySQL Working
+## Get MySQL or MariaDB Working
 
-Install and configure the MySQL server on your LMT server node.
+Install and configure the MySQL/MariaDB server on your LMT server node.
 Users starting from scratch with MySQL will want to do something like this:
 
         # /sbin/service mysqld start
