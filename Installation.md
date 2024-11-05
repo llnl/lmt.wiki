@@ -101,6 +101,27 @@ Users starting from scratch with MySQL will want to do something like this:
         # /sbin/service mysqld start
         # msyql_secure_installation
 
+LMT uses C libraries provided by MySQL and MariaDB to connect to the running
+database. To verify if the required libraries are installed, you can use the
+following command:
+
+        # ls /usr/lib64/*{mariadb,mysql}*/plugin /usr/lib64/*{mariadb,mysql}*.so* /usr/include/mysql/mysql.h
+
+If the libraries are installed, you should see something similar to:
+
+        /usr/lib64/mariadb/plugin/caching_sha2_password.so
+        /usr/lib64/libmariadb.so.3
+        /usr/include/mysql/mysql.h
+
+If not, you must install them. Depending on your distro, they may be provided by
+packages called
+
+        *MariaDB-shared* and *MariaDB-devel*.
+        or
+        *mysql-connector-c-shared* and *mysql-connector-c-devel*
+        or
+        *mariadb-connector-c-shared* and *mariadb-connector-c-devel*
+
 The database will need two LMT users, one for read-write access to the
 database, and one for read-only access.  Use _/usr/share/lmt/mkusers.sql_
 as a template, running as a privileged mysql user:
